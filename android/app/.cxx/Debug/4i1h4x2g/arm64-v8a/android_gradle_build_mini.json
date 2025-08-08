@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/adeyemialadesuyi/desktop/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/adeyemialadesuyi/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/adeyemialadesuyi/Desktop/unistudy_mobile/android/app/.cxx/Debug/4i1h4x2g/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/adeyemialadesuyi/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/adeyemialadesuyi/Desktop/unistudy_mobile/android/app/.cxx/Debug/4i1h4x2g/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

@@ -1,0 +1,2 @@
+/Users/adeyemialadesuyi/Desktop/unistudy_mobile/android/app/.cxx/Debug/4i1h4x2g/x86/CMakeFiles/edit_cache.dir
+/Users/adeyemialadesuyi/Desktop/unistudy_mobile/android/app/.cxx/Debug/4i1h4x2g/x86/CMakeFiles/rebuild_cache.dir
